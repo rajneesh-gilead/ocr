@@ -1,0 +1,349 @@
+2026-12-15 19:19:42,437 - INFO - PDF Extraction System Started
+2026-12-15 19:19:42,438 - INFO - Input Directory: C:\Users\rrai1\OneDrive - Gilead Sciences\Desktop\New folder (2)\pdf_extraction_system\input_pdfs
+2026-12-15 19:19:42,438 - INFO - Output Directory: C:\Users\rrai1\OneDrive - Gilead Sciences\Desktop\New folder (2)\pdf_extraction_system\output_data
+2026-12-15 19:19:42,441 - INFO - Found 1 PDF file(s) to process
+2026-12-15 19:19:42,442 - INFO - ================================================================================
+2026-12-15 19:19:42,444 - INFO - Starting extraction for: sample_agreement4.pdf
+2026-12-15 19:19:42,447 - INFO - ================================================================================
+2026-12-15 19:19:42,448 - INFO - Starting extraction from: sample_agreement4.pdf
+2026-12-15 19:19:42,473 - INFO - Total pages: 28
+2026-12-15 19:19:42,478 - INFO - Processed 5/28 pages
+2026-12-15 19:19:42,482 - INFO - Processed 10/28 pages
+2026-12-15 19:19:42,486 - INFO - Processed 15/28 pages
+2026-12-15 19:19:42,494 - INFO - Processed 20/28 pages
+2026-12-15 19:19:42,499 - INFO - Processed 25/28 pages
+2026-12-15 19:19:42,502 - INFO - Successfully extracted text from 0 pages
+2026-12-15 19:19:42,526 - INFO - Text saved successfully to: C:\Users\rrai1\OneDrive - Gilead Sciences\Desktop\New folder (2)\pdf_extraction_system\output_data\sample_agreement4_extracted.txt
+2026-12-15 19:19:42,526 - INFO - Processing extracted data...
+2026-12-15 19:19:42,528 - INFO - Processed data: 6 main sections
+2026-12-15 19:19:42,530 - INFO - Processed data saved to: C:\Users\rrai1\OneDrive - Gilead Sciences\Desktop\New folder (2)\pdf_extraction_system\output_data\sample_agreement4_processed.txt
+2026-12-15 19:19:42,533 - INFO - Summary report saved to: C:\Users\rrai1\OneDrive - Gilead Sciences\Desktop\New folder (2)\pdf_extraction_system\output_data\sample_agreement4_summary.txt
+2026-12-15 19:19:42,533 - INFO - ================================================================================
+2026-12-15 19:19:42,533 - INFO - Extraction complete!
+2026-12-15 19:19:42,533 - INFO - Output files:
+2026-12-15 19:19:42,533 - INFO -   - sample_agreement4_extracted.txt
+2026-12-15 19:19:42,533 - INFO -   - sample_agreement4_processed.txt
+2026-12-15 19:19:42,533 - INFO -   - sample_agreement4_summary.txt
+2026-12-15 19:19:42,533 - INFO - ================================================================================
+2026-12-15 19:19:42,533 - INFO - 
+Processing complete: 1/1 files processed successfully
+2026-12-15 19:19:42,533 - INFO - PDF Extraction System Completed
+2026-12-15 19:22:03,908 - INFO - PDF Extraction System Started
+2026-12-15 19:22:03,909 - INFO - Input Directory: C:\Users\rrai1\OneDrive - Gilead Sciences\Desktop\New folder (2)\pdf_extraction_system\input_pdfs
+2026-12-15 19:22:03,909 - INFO - Output Directory: C:\Users\rrai1\OneDrive - Gilead Sciences\Desktop\New folder (2)\pdf_extraction_system\output_data
+2026-12-15 19:22:03,910 - INFO - Found 1 PDF file(s) to process
+2026-12-15 19:22:03,910 - INFO - ================================================================================
+2026-12-15 19:22:03,910 - INFO - Starting extraction for: sample_agreement4.pdf
+2026-12-15 19:22:03,911 - INFO - ================================================================================
+2026-12-15 19:22:03,911 - INFO - Starting extraction from: sample_agreement4.pdf
+2026-12-15 19:22:03,911 - INFO - Attempting text extraction with pdfplumber...
+2026-12-15 19:22:03,926 - INFO - PDF has 28 pages
+2026-12-15 19:22:03,930 - INFO - Processed 5/28 pages
+2026-12-15 19:22:03,933 - INFO - Processed 10/28 pages
+2026-12-15 19:22:03,936 - INFO - Processed 15/28 pages
+2026-12-15 19:22:03,939 - INFO - Processed 20/28 pages
+2026-12-15 19:22:03,942 - INFO - Processed 25/28 pages
+2026-12-15 19:22:03,944 - INFO - Extracted text from 0 pages
+2026-12-15 19:22:03,946 - INFO - Text extraction yielded limited results, converting to images...
+2026-12-15 19:22:03,946 - INFO - Converting PDF to images for processing...
+2026-12-15 19:22:04,062 - ERROR - Image conversion extraction failed: Unable to get page count. Is poppler installed and in PATH?
+2026-12-15 19:22:04,062 - WARNING - Could not extract sufficient text from PDF
+2026-12-15 19:22:04,064 - INFO - Text saved successfully to: C:\Users\rrai1\OneDrive - Gilead Sciences\Desktop\New folder (2)\pdf_extraction_system\output_data\sample_agreement4_extracted.txt
+2026-12-15 19:22:04,065 - INFO - Processing extracted data...
+2026-12-15 19:22:04,066 - INFO - Processed data: 6 main sections
+2026-12-15 19:22:04,068 - INFO - Processed data saved to: C:\Users\rrai1\OneDrive - Gilead Sciences\Desktop\New folder (2)\pdf_extraction_system\output_data\sample_agreement4_processed.txt
+2026-12-15 19:22:04,072 - INFO - Summary report saved to: C:\Users\rrai1\OneDrive - Gilead Sciences\Desktop\New folder (2)\pdf_extraction_system\output_data\sample_agreement4_summary.txt
+2026-12-15 19:22:04,072 - INFO - ================================================================================
+2026-12-15 19:22:04,072 - INFO - Extraction complete!
+2026-12-15 19:22:04,072 - INFO - Output files:
+2026-12-15 19:22:04,072 - INFO -   - sample_agreement4_extracted.txt
+2026-12-15 19:22:04,072 - INFO -   - sample_agreement4_processed.txt
+2026-12-15 19:22:04,072 - INFO -   - sample_agreement4_summary.txt
+2026-12-15 19:22:04,072 - INFO - ================================================================================
+2026-12-15 19:22:04,073 - INFO - 
+Processing complete: 1/1 files processed successfully
+2026-12-15 19:22:04,073 - INFO - PDF Extraction System Completed
+2026-12-15 19:23:25,521 - INFO - PDF Extraction System Starting
+2026-12-15 19:23:25,521 - INFO - Input: C:\Users\rrai1\OneDrive - Gilead Sciences\Desktop\New folder (2)\pdf_extraction_system\input_pdfs
+2026-12-15 19:23:25,522 - INFO - Output: C:\Users\rrai1\OneDrive - Gilead Sciences\Desktop\New folder (2)\pdf_extraction_system\output_data
+2026-12-15 19:23:25,522 - INFO - 
+2026-12-15 19:23:25,524 - INFO - Found 1 PDF file(s)
+
+2026-12-15 19:23:25,525 - INFO - ================================================================================
+2026-12-15 19:23:25,526 - INFO - Processing: sample_agreement4.pdf
+2026-12-15 19:23:25,526 - INFO - ================================================================================
+2026-12-15 19:23:25,527 - INFO - Opening PDF: sample_agreement4.pdf
+2026-12-15 19:23:25,544 - INFO - PDF Metadata found
+2026-12-15 19:23:25,547 - INFO - Analyzed 5/28 pages
+2026-12-15 19:23:25,551 - INFO - Analyzed 10/28 pages
+2026-12-15 19:23:25,555 - INFO - Analyzed 15/28 pages
+2026-12-15 19:23:25,558 - INFO - Analyzed 20/28 pages
+2026-12-15 19:23:25,561 - INFO - Analyzed 25/28 pages
+2026-12-15 19:23:25,564 - INFO - Successfully analyzed 28 pages (0 with text)
+2026-12-15 19:23:25,568 - INFO - Information saved to: C:\Users\rrai1\OneDrive - Gilead Sciences\Desktop\New folder (2)\pdf_extraction_system\output_data\sample_agreement4_extracted.txt
+2026-12-15 19:23:25,570 - INFO - Processed data: 6 main sections
+2026-12-15 19:23:25,572 - INFO - Processed data saved
+2026-12-15 19:23:25,573 - INFO - All files saved successfully
+2026-12-15 19:23:25,574 - INFO - Output: output_data/
+2026-12-15 19:23:25,574 - INFO - ================================================================================
+2026-12-15 19:23:25,574 - INFO - 
+2026-12-15 19:23:25,575 - INFO - COMPLETE: 1/1 files processed successfully
+2026-12-15 19:29:12,828 - INFO - PDF Extraction System Starting
+2026-12-15 19:29:12,829 - INFO - Input: C:\Users\rrai1\OneDrive - Gilead Sciences\Desktop\New folder (2)\pdf_extraction_system\input_pdfs
+2026-12-15 19:29:12,830 - INFO - Output: C:\Users\rrai1\OneDrive - Gilead Sciences\Desktop\New folder (2)\pdf_extraction_system\output_data
+2026-12-15 19:29:12,830 - INFO - 
+2026-12-15 19:29:12,831 - INFO - Found 1 PDF file(s)
+
+2026-12-15 19:29:12,832 - INFO - ================================================================================
+2026-12-15 19:29:12,832 - INFO - Processing: sample_agreement4.pdf
+2026-12-15 19:29:12,833 - INFO - ================================================================================
+2026-12-15 19:29:12,833 - INFO - Opening PDF: sample_agreement4.pdf
+2026-12-15 19:29:12,846 - INFO - PDF Metadata found
+2026-12-15 19:29:12,850 - INFO - Analyzed 5/28 pages
+2026-12-15 19:29:12,854 - INFO - Analyzed 10/28 pages
+2026-12-15 19:29:12,861 - INFO - Analyzed 15/28 pages
+2026-12-15 19:29:12,865 - INFO - Analyzed 20/28 pages
+2026-12-15 19:29:12,881 - INFO - Analyzed 25/28 pages
+2026-12-15 19:29:12,885 - INFO - Successfully analyzed 28 pages (0 with text)
+2026-12-15 19:29:12,897 - INFO - Information saved to: C:\Users\rrai1\OneDrive - Gilead Sciences\Desktop\New folder (2)\pdf_extraction_system\output_data\sample_agreement4_extracted.txt
+2026-12-15 19:29:12,901 - INFO - Processed data: 6 main sections
+2026-12-15 19:29:12,903 - INFO - Processed data saved
+2026-12-15 19:29:12,906 - INFO - All files saved successfully
+2026-12-15 19:29:12,906 - INFO - Output: output_data/
+2026-12-15 19:29:12,906 - INFO - ================================================================================
+2026-12-15 19:29:12,907 - INFO - 
+2026-12-15 19:29:12,907 - INFO - COMPLETE: 1/1 files processed successfully
+2026-12-16 19:39:19,728 - INFO - PDF Extraction System Starting
+2026-12-16 19:39:19,728 - INFO - Input: C:\Users\rrai1\OneDrive - Gilead Sciences\Desktop\extraction\pdf_extraction_system\input_pdfs
+2026-12-16 19:39:19,729 - INFO - Output: C:\Users\rrai1\OneDrive - Gilead Sciences\Desktop\extraction\pdf_extraction_system\output_data
+2026-12-16 19:39:19,729 - INFO - 
+2026-12-16 19:39:19,729 - INFO - Found 1 PDF file(s)
+
+2026-12-16 19:39:19,730 - INFO - ================================================================================
+2026-12-16 19:39:19,730 - INFO - Processing: sample_agreement4.pdf
+2026-12-16 19:39:19,730 - INFO - ================================================================================
+2026-12-16 19:39:19,731 - INFO - Opening PDF: sample_agreement4.pdf
+2026-12-16 19:39:19,748 - ERROR - Error: Scanned pages require Tesseract OCR. Install it and add tesseract.exe to PATH, then run the extraction again.
+Traceback (most recent call last):
+  File "C:\Users\rrai1\AppData\Local\Programs\Python\Python313\Lib\site-packages\pytesseract\pytesseract.py", line 451, in get_tesseract_version
+    output = subprocess.check_output(
+        [tesseract_cmd, '--version'],
+    ...<2 lines>...
+        stdin=subprocess.DEVNULL,
+    )
+  File "C:\Users\rrai1\AppData\Local\Programs\Python\Python313\Lib\subprocess.py", line 473, in check_output
+    return run(*popenargs, stdout=PIPE, timeout=timeout, check=True,
+           ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+               **kwargs).stdout
+               ^^^^^^^^^
+  File "C:\Users\rrai1\AppData\Local\Programs\Python\Python313\Lib\subprocess.py", line 555, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rrai1\AppData\Local\Programs\Python\Python313\Lib\subprocess.py", line 1040, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                        pass_fds, cwd, env,
+                        ^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+                        gid, gids, uid, umask,
+                        ^^^^^^^^^^^^^^^^^^^^^^
+                        start_new_session, process_group)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rrai1\AppData\Local\Programs\Python\Python313\Lib\subprocess.py", line 1555, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+                             # no special security
+                             ^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+                             cwd,
+                             ^^^^
+                             startupinfo)
+                             ^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] The system cannot find the file specified
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\rrai1\OneDrive - Gilead Sciences\Desktop\extraction\pdf_extraction_system\extractors\simple_extractor.py", line 45, in extract_pdf_info
+    pytesseract.get_tesseract_version()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\rrai1\AppData\Local\Programs\Python\Python313\Lib\site-packages\pytesseract\pytesseract.py", line 163, in wrapper
+    wrapper._result = func(*args, **kwargs)
+                      ~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\rrai1\AppData\Local\Programs\Python\Python313\Lib\site-packages\pytesseract\pytesseract.py", line 458, in get_tesseract_version
+    raise TesseractNotFoundError()
+pytesseract.pytesseract.TesseractNotFoundError: tesseract is not installed or it's not in your PATH. See README file for more information.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\rrai1\OneDrive - Gilead Sciences\Desktop\extraction\pdf_extraction_system\main.py", line 31, in extract_and_save_pdf
+    result = extractor.extract_pdf_info(pdf_path)
+  File "C:\Users\rrai1\OneDrive - Gilead Sciences\Desktop\extraction\pdf_extraction_system\extractors\simple_extractor.py", line 47, in extract_pdf_info
+    raise RuntimeError(
+    ...<2 lines>...
+    ) from exc
+RuntimeError: Scanned pages require Tesseract OCR. Install it and add tesseract.exe to PATH, then run the extraction again.
+2026-12-16 19:39:19,770 - INFO - 
+2026-12-16 19:39:19,770 - INFO - COMPLETE: 0/1 files processed successfully
+2026-12-16 19:39:22,032 - INFO - Opening PDF: document.pdf
+2026-12-16 19:39:22,034 - INFO - Running OCR on page 2/2
+2026-12-16 19:39:22,038 - INFO - Opening PDF: document.pdf
+2026-12-16 19:39:22,043 - INFO - Opening PDF: document.pdf
+2026-12-16 19:39:22,044 - INFO - Running OCR on page 1/1
+2026-12-16 19:39:22,045 - WARNING - No text extracted from page 1; it may be blank or unreadable
+2026-12-16 19:44:57,682 - INFO - PDF Extraction System Starting
+2026-12-16 19:44:57,682 - INFO - Input: C:\Users\rrai1\OneDrive - Gilead Sciences\Desktop\extraction\pdf_extraction_system\input_pdfs
+2026-12-16 19:44:57,683 - INFO - Output: C:\Users\rrai1\OneDrive - Gilead Sciences\Desktop\extraction\pdf_extraction_system\output_data
+2026-12-16 19:44:57,683 - INFO - 
+2026-12-16 19:44:57,683 - INFO - Found 1 PDF file(s)
+
+2026-12-16 19:44:57,684 - INFO - ================================================================================
+2026-12-16 19:44:57,684 - INFO - Processing: sample_agreement4.pdf
+2026-12-16 19:44:57,684 - INFO - ================================================================================
+2026-12-16 19:44:57,685 - INFO - Opening PDF: sample_agreement4.pdf
+2026-12-16 19:44:57,700 - INFO - Running OCR on page 1/28
+2026-12-16 19:44:57,764 - INFO - Opening PDF: document.pdf
+2026-12-16 19:44:57,766 - INFO - Running OCR on page 2/2
+2026-12-16 19:44:57,771 - INFO - Opening PDF: document.pdf
+2026-12-16 19:44:57,778 - INFO - Opening PDF: document.pdf
+2026-12-16 19:44:57,780 - INFO - Running OCR on page 1/1
+2026-12-16 19:44:57,783 - WARNING - No text extracted from page 1; it may be blank or unreadable
+2026-12-16 19:44:57,788 - INFO - Opening PDF: document.pdf
+2026-12-16 19:44:57,789 - INFO - Running OCR on page 1/1
+2026-12-16 19:44:59,238 - INFO - Running OCR on page 2/28
+2026-12-16 19:45:01,315 - INFO - Running OCR on page 3/28
+2026-12-16 19:45:02,764 - INFO - Running OCR on page 4/28
+2026-12-16 19:45:04,149 - INFO - Running OCR on page 5/28
+2026-12-16 19:45:05,350 - INFO - Running OCR on page 6/28
+2026-12-16 19:45:06,574 - INFO - Running OCR on page 7/28
+2026-12-16 19:45:07,629 - INFO - Running OCR on page 8/28
+2026-12-16 19:45:08,850 - INFO - Running OCR on page 9/28
+2026-12-16 19:45:09,960 - INFO - Running OCR on page 10/28
+2026-12-16 19:45:11,004 - INFO - Running OCR on page 11/28
+2026-12-16 19:45:12,333 - INFO - Running OCR on page 12/28
+2026-12-16 19:45:13,415 - INFO - Running OCR on page 13/28
+2026-12-16 19:45:14,445 - INFO - Running OCR on page 14/28
+2026-12-16 19:45:15,501 - INFO - Running OCR on page 15/28
+2026-12-16 19:45:16,565 - INFO - Running OCR on page 16/28
+2026-12-16 19:45:17,608 - INFO - Running OCR on page 17/28
+2026-12-16 19:45:18,678 - INFO - Running OCR on page 18/28
+2026-12-16 19:45:19,749 - INFO - Running OCR on page 19/28
+2026-12-16 19:45:20,846 - INFO - Running OCR on page 20/28
+2026-12-16 19:45:21,931 - INFO - Running OCR on page 21/28
+2026-12-16 19:45:23,012 - INFO - Running OCR on page 22/28
+2026-12-16 19:45:24,097 - INFO - Running OCR on page 23/28
+2026-12-16 19:45:25,319 - INFO - Running OCR on page 24/28
+2026-12-16 19:45:26,221 - INFO - Running OCR on page 25/28
+2026-12-16 19:45:27,231 - INFO - Running OCR on page 26/28
+2026-12-16 19:45:28,106 - INFO - Running OCR on page 27/28
+2026-12-16 19:45:29,058 - INFO - Running OCR on page 28/28
+2026-12-16 19:45:30,019 - INFO - Information saved to: C:\Users\rrai1\OneDrive - Gilead Sciences\Desktop\extraction\pdf_extraction_system\output_data\sample_agreement4_extracted.txt
+2026-12-16 19:45:30,024 - INFO - Processed data: 6 main sections
+2026-12-16 19:45:30,025 - INFO - Processed data saved
+2026-12-16 19:45:30,027 - INFO - All files saved successfully
+2026-12-16 19:45:30,027 - INFO - Output: output_data/
+2026-12-16 19:45:30,027 - INFO - ================================================================================
+2026-12-16 19:45:30,027 - INFO - 
+2026-12-16 19:45:30,027 - INFO - COMPLETE: 1/1 files processed successfully
+2026-12-16 19:46:29,323 - INFO - PDF Extraction System Starting
+2026-12-16 19:46:29,323 - INFO - Input: C:\Users\rrai1\OneDrive - Gilead Sciences\Desktop\extraction\pdf_extraction_system\input_pdfs
+2026-12-16 19:46:29,324 - INFO - Output: C:\Users\rrai1\OneDrive - Gilead Sciences\Desktop\extraction\pdf_extraction_system\output_data
+2026-12-16 19:46:29,324 - INFO - 
+2026-12-16 19:46:29,324 - INFO - Found 1 PDF file(s)
+
+2026-12-16 19:46:29,325 - INFO - ================================================================================
+2026-12-16 19:46:29,325 - INFO - Processing: sample_agreement4.pdf
+2026-12-16 19:46:29,326 - INFO - ================================================================================
+2026-12-16 19:46:29,326 - INFO - Opening PDF: sample_agreement4.pdf
+2026-12-16 19:46:29,339 - INFO - Running OCR on page 1/28
+2026-12-16 19:46:29,404 - INFO - Opening PDF: document.pdf
+2026-12-16 19:46:29,405 - INFO - Running OCR on page 2/2
+2026-12-16 19:46:29,409 - INFO - Opening PDF: document.pdf
+2026-12-16 19:46:29,413 - INFO - Opening PDF: document.pdf
+2026-12-16 19:46:29,414 - INFO - Running OCR on page 1/1
+2026-12-16 19:46:29,415 - WARNING - No text extracted from page 1; it may be blank or unreadable
+2026-12-16 19:46:29,418 - INFO - Opening PDF: document.pdf
+2026-12-16 19:46:29,419 - INFO - Running OCR on page 1/1
+2026-12-16 19:46:31,083 - INFO - Running OCR on page 2/28
+2026-12-16 19:46:32,305 - INFO - Running OCR on page 3/28
+2026-12-16 19:46:35,043 - INFO - Running OCR on page 4/28
+2026-12-16 19:46:36,380 - INFO - Running OCR on page 5/28
+2026-12-16 19:46:37,714 - INFO - Running OCR on page 6/28
+2026-12-16 19:46:38,996 - INFO - Running OCR on page 7/28
+2026-12-16 19:46:40,371 - INFO - Running OCR on page 8/28
+2026-12-16 19:46:41,965 - INFO - Running OCR on page 9/28
+2026-12-16 19:46:43,238 - INFO - Running OCR on page 10/28
+2026-12-16 19:46:44,637 - INFO - Running OCR on page 11/28
+2026-12-16 19:46:45,900 - INFO - Running OCR on page 12/28
+2026-12-16 19:46:47,190 - INFO - Running OCR on page 13/28
+2026-12-16 19:46:48,494 - INFO - Running OCR on page 14/28
+2026-12-16 19:46:49,872 - INFO - Running OCR on page 15/28
+2026-12-16 19:46:51,155 - INFO - Running OCR on page 16/28
+2026-12-16 19:46:52,445 - INFO - Running OCR on page 17/28
+2026-12-16 19:46:53,847 - INFO - Running OCR on page 18/28
+2026-12-16 19:46:54,932 - INFO - Running OCR on page 19/28
+2026-12-16 19:46:56,096 - INFO - Running OCR on page 20/28
+2026-12-16 19:46:57,539 - INFO - Running OCR on page 21/28
+2026-12-16 19:46:58,806 - INFO - Running OCR on page 22/28
+2026-12-16 19:46:59,944 - INFO - Running OCR on page 23/28
+2026-12-16 19:47:01,251 - INFO - Running OCR on page 24/28
+2026-12-16 19:47:03,386 - INFO - Running OCR on page 25/28
+2026-12-16 19:47:04,618 - INFO - Running OCR on page 26/28
+2026-12-16 19:47:05,580 - INFO - Running OCR on page 27/28
+2026-12-16 19:47:06,769 - INFO - Running OCR on page 28/28
+2026-12-16 19:47:07,764 - INFO - Information saved to: C:\Users\rrai1\OneDrive - Gilead Sciences\Desktop\extraction\pdf_extraction_system\output_data\sample_agreement4_extracted.txt
+2026-12-16 19:47:07,768 - INFO - Processed data: 6 main sections
+2026-12-16 19:47:07,769 - INFO - Processed data saved
+2026-12-16 19:47:07,771 - INFO - All files saved successfully
+2026-12-16 19:47:07,771 - INFO - Output: output_data/
+2026-12-16 19:47:07,771 - INFO - ================================================================================
+2026-12-16 19:47:07,771 - INFO - 
+2026-12-16 19:47:07,771 - INFO - COMPLETE: 1/1 files processed successfully
+2026-12-17 15:43:14,419 - INFO - PDF Extraction System Starting
+2026-12-17 15:43:14,422 - INFO - Input: C:\Users\rrai1\OneDrive - Gilead Sciences\Desktop\extraction\pdf_extraction_system\input_pdfs
+2026-12-17 15:43:14,435 - INFO - Output: C:\Users\rrai1\OneDrive - Gilead Sciences\Desktop\extraction\pdf_extraction_system\output_data
+2026-12-17 15:43:14,440 - INFO - 
+2026-12-17 15:43:14,445 - INFO - Found 1 PDF file(s)
+
+2026-12-17 15:43:14,448 - INFO - ================================================================================
+2026-12-17 15:43:14,473 - INFO - Processing: sample_agreement5.pdf
+2026-12-17 15:43:14,476 - INFO - ================================================================================
+2026-12-17 15:43:14,491 - INFO - Opening PDF: sample_agreement5.pdf
+2026-12-17 15:43:14,528 - INFO - Running OCR on page 1/29
+2026-12-17 15:43:18,339 - INFO - Running OCR on page 2/29
+2026-12-17 15:43:20,322 - INFO - Running OCR on page 3/29
+2026-12-17 15:43:22,037 - INFO - Running OCR on page 4/29
+2026-12-17 15:43:24,449 - INFO - Running OCR on page 5/29
+2026-12-17 15:43:26,543 - INFO - Running OCR on page 6/29
+2026-12-17 15:43:28,372 - INFO - Running OCR on page 7/29
+2026-12-17 15:43:29,889 - INFO - Running OCR on page 8/29
+2026-12-17 15:43:31,625 - INFO - Running OCR on page 9/29
+2026-12-17 15:43:33,470 - INFO - Running OCR on page 10/29
+2026-12-17 15:43:35,215 - INFO - Running OCR on page 11/29
+2026-12-17 15:43:36,818 - INFO - Running OCR on page 12/29
+2026-12-17 15:43:38,319 - INFO - Running OCR on page 13/29
+2026-12-17 15:43:39,940 - INFO - Running OCR on page 14/29
+2026-12-17 15:43:41,530 - INFO - Running OCR on page 15/29
+2026-12-17 15:43:43,165 - INFO - Running OCR on page 16/29
+2026-12-17 15:43:44,772 - INFO - Running OCR on page 17/29
+2026-12-17 15:43:46,443 - INFO - Running OCR on page 18/29
+2026-12-17 15:43:48,094 - INFO - Running OCR on page 19/29
+2026-12-17 15:43:49,778 - INFO - Running OCR on page 20/29
+2026-12-17 15:43:51,485 - INFO - Running OCR on page 21/29
+2026-12-17 15:43:53,101 - INFO - Running OCR on page 22/29
+2026-12-17 15:43:54,764 - INFO - Running OCR on page 23/29
+2026-12-17 15:43:56,475 - INFO - Running OCR on page 24/29
+2026-12-17 15:43:57,999 - INFO - Running OCR on page 25/29
+2026-12-17 15:43:59,687 - INFO - Running OCR on page 26/29
+2026-12-17 15:44:01,076 - INFO - Running OCR on page 27/29
+2026-12-17 15:44:02,444 - INFO - Running OCR on page 28/29
+2026-12-17 15:44:03,933 - INFO - Running OCR on page 29/29
+2026-12-17 15:44:05,450 - INFO - Information saved to: C:\Users\rrai1\OneDrive - Gilead Sciences\Desktop\extraction\pdf_extraction_system\output_data\sample_agreement5_extracted.txt
+2026-12-17 15:44:05,456 - INFO - Processed data: 6 main sections
+2026-12-17 15:44:05,459 - INFO - Processed data saved
+2026-12-17 15:44:05,462 - INFO - All files saved successfully
+2026-12-17 15:44:05,463 - INFO - Output: output_data/
+2026-12-17 15:44:05,463 - INFO - ================================================================================
+2026-12-17 15:44:05,464 - INFO - 
+2026-12-17 15:44:05,464 - INFO - COMPLETE: 1/1 files processed successfully

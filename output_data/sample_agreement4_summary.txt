@@ -1,0 +1,23 @@
+================================================================================
+EXTRACTION SUMMARY
+================================================================================
+
+Date: 2026-12-16 19:47:07
+File: sample_agreement4.pdf
+File Size: 1.35 MB
+Total Pages: 28
+Extracted Text Pages: 28
+Embedded Text Pages: 0
+OCR Text Pages: 28
+
+STATUS:
+--------------------------------------------------------------------------------
+Extracted text from 28 of 28 pages.
+OCR text may contain errors; verify important details against the original PDF.
+
+
+OUTPUT FILES GENERATED:
+--------------------------------------------------------------------------------
+1. sample_agreement4_extracted.txt - Full extracted content
+2. sample_agreement4_processed.txt - Processed data summary
+3. sample_agreement4_summary.txt - This summary report

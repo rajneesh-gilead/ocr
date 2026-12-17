@@ -1,0 +1,19 @@
+================================================================================
+PROCESSED DATA SUMMARY
+================================================================================
+
+Automatically identified fields are estimates; verify them against the PDF.
+
+DOCUMENT METADATA
+--------------------------------------------------------------------------------
+TITLE: SAFETY DATA EXCHANGE AGREEMENT
+EFFECTIVE_DATE: 01 November 2007
+VERSION: 1.0
+PARTIES: ['Gilead Sciences International Ltd', 'UCB Pharma S.A.']
+
+
+DOCUMENT STRUCTURE
+--------------------------------------------------------------------------------
+Total Pages: 29
+Total Words: 10183
+Key Terms Found: 0

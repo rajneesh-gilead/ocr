@@ -1,0 +1,19 @@
+================================================================================
+PROCESSED DATA SUMMARY
+================================================================================
+
+Automatically identified fields are estimates; verify them against the PDF.
+
+DOCUMENT METADATA
+--------------------------------------------------------------------------------
+TITLE: SAFETY DATA EXCHANGE AGREEMENT
+EFFECTIVE_DATE: 17 September 2007
+VERSION: 1.0
+PARTIES: ['Gilead Sciences International Limited', 'Swedish Orphan International AB']
+
+
+DOCUMENT STRUCTURE
+--------------------------------------------------------------------------------
+Total Pages: 28
+Total Words: 9934
+Key Terms Found: 0
